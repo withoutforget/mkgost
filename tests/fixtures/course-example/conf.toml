@@ -1,0 +1,27 @@
+[document]
+title = "Форматтер учебных работ"
+author = "Учебный автор"
+group = "У-01"
+course = "Учебная дисциплина"
+teacher = ""
+department = ""
+city = "Учебный город"
+year = "2026"
+work = "ДЕМОНСТРАЦИОННЫЙ ОТЧЁТ"
+
+[layout]
+cover = false
+contents = false
+chapter_break = true
+
+[captions.figure]
+position = "bottom"
+align = "center"
+
+[captions.table]
+position = "top"
+align = "left"
+
+[captions.code]
+position = "top"
+align = "left"

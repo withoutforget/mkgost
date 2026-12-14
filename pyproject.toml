@@ -1,0 +1,22 @@
+[project]
+name = "mkgost"
+version = "0.1.0"
+description = "Учебные документы из Markdown и TOML"
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.ruff]
+line-length = 69
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "UP", "B", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
+disallow_any_explicit = true
+warn_unreachable = true
+mypy_path = ["src"]
+files = ["src", "tests"]

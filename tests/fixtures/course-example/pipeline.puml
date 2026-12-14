@@ -1,0 +1,14 @@
+@startuml
+!pragma layout smetana
+left to right direction
+skinparam backgroundColor white
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 18
+rectangle "Наш Markdown\nи conf.toml" as source
+rectangle "Parser\nDocument / Block" as model
+rectangle "Renderer\nTypst → PDF" as pdf
+rectangle "Exporter\nDOCX / PPTX" as office
+source --> model
+model --> pdf
+model --> office
+@enduml

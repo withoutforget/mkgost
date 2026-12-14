@@ -1,0 +1,17 @@
+#!/bin/sh
+set -eu
+entry=$0
+while [ -L "$entry" ]; do
+    link=$(readlink "$entry")
+    case "$link" in
+        /*) entry=$link ;;
+        *) entry=$(dirname "$entry")/$link ;;
+    esac
+done
+base=$(CDPATH= cd -- "$(dirname "$entry")/.." && pwd)
+python=$base/.venv/bin/python
+if [ ! -x "$python" ]; then
+    printf '%s\n' 'Сначала запустите scripts/install.sh.' >&2
+    exit 2
+fi
+exec "$python" -X utf8 "$base/src/main.py" "$@"
