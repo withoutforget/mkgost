@@ -1,0 +1,23 @@
+[document]
+title = "Практикум: 01-first"
+author = "Учебный автор"
+group = "Демо"
+course = "Практикум mkgost"
+year = "2026"
+
+[layout]
+cover = false
+contents = false
+chapter_break = false
+
+[captions.figure]
+position = "bottom"
+align = "center"
+
+[captions.table]
+position = "top"
+align = "left"
+
+[captions.code]
+position = "top"
+align = "left"

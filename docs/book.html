@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Язык mkgost: спецификация и учебник с практикой">
+<title>mkgost — спецификация и практический гайдбук</title>
+<style>{{FONTS}}
+{{CSS}}</style>
+</head>
+<body>
+<a class="skip" href="#reading">Перейти к книге</a>
+<div id="progress" aria-hidden="true"></div>
+<aside class="sidebar" aria-label="Оглавление книги">
+<div class="brand"><a href="#home"><strong>mkgost<span style="color:#a7dccc">.</span></strong></a>
+<small>Один исходник. Готовые документы.</small></div>
+<nav id="toc" class="nav-scroll" aria-label="Разделы"></nav>
+<div class="nav-bottom">Формат 0.1 · Книга 01<br>Полностью офлайн · / для поиска</div>
+</aside>
+<div id="scrim" aria-hidden="true"></div>
+<div class="shell">
+<header class="toolbar">
+<button id="menu" type="button" aria-expanded="false" aria-label="Оглавление">☰</button>
+<div class="searchbox">
+<input id="search" type="search" placeholder="Поиск по книге  /" aria-label="Поиск по книге" aria-expanded="false" aria-controls="results" autocomplete="off">
+<div id="results" role="region" aria-label="Результаты поиска"></div>
+</div>
+<button id="theme" type="button">Тема: Светлая</button>
+<button id="print" type="button">Печать</button>
+</header>
+<main id="reading">
+<header class="hero" id="home">
+<div class="eyebrow">Спецификация + практический гайдбук</div>
+<h1>От первой строки<br>до готовой работы.</h1>
+<p>Разберитесь в языке, соберите свой первый документ
+и научитесь управлять оформлением. Правила и практика —
+в одной книге, которую можно читать без интернета.</p>
+<div class="routes">
+<a class="route" href="#part-spec"><span>ЧАСТЬ I / СПРАВОЧНИК</span><b>Как устроен формат ↗</b><small>Синтаксис, семантика, настройки и диагностика.
+Точные правила, к которым удобно возвращаться.</small></a>
+<a class="route" href="#part-guide"><span>ЧАСТЬ II / ПРАКТИКА</span><b>Соберите первый проект ↗</b><small>Последовательные уроки, рабочие файлы,
+результаты и упражнения для самостоятельной работы.</small></a>
+</div>
+<div class="meta-strip"><span>Версия языка 0.1</span><span>PDF · DOCX · PPTX</span><span>Python 3.13+</span><span>14 декабря 2026</span></div>
+</header>
+<section class="part" id="part-spec" data-label="I. Спецификация языка">
+<div class="eyebrow">Часть I / Точное описание</div>
+<h1>Спецификация языка mkgost</h1>
+{{SPEC}}
+</section>
+<section class="part" id="part-guide" data-label="II. Практический гайдбук">
+<div class="eyebrow">Часть II / Учимся на проектах</div>
+<h1>Практический гайдбук</h1>
+{{GUIDE}}
+</section>
+<footer class="book-footer">mkgost 0.1. Спецификация языка и учебные проекты.<br>
+Исходники и установщик: <a href="https://github.com/withoutforget/mkgost">github.com/withoutforget/mkgost</a>.
+Книга и примеры входят в комплект.</footer>
+</main>
+</div>
+<script>{{JS}}</script>
+</body>
+</html>
